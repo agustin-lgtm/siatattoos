@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIA · Fine Line Tattoo &amp; Permanent Makeup · Polanco, CDMX</title>
+<meta name="description" content="SIA · Estudio de fine line tattoo y permanent makeup en Polanco, CDMX. Tatuajes y maquillaje permanente para una clientela internacional. ES · EN · RU.">
+<meta property="og:title" content="SIA · Fine Line &amp; Permanent Makeup · Polanco">
+<meta property="og:description" content="Estudio boutique en Polanco. Fine line tattoo + maquillaje permanente. Atención trilingüe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --slate:#1f242e;
+  --slate-deep:#10131a;
+  --slate-soft:#2e3540;
+  --cream:#efe9dd;
+  --cream-soft:#f6f1e6;
+  --cream-warm:#e6dec8;
+  --paper:#faf5eb;
+  --champagne:#c6a877;
+  --champagne-soft:#dec898;
+  --champagne-deep:#8b6f43;
+  --mauve:#a08099;
+  --mauve-soft:#cab8c4;
+  --rose-dust:#cba9a3;
+  --ink:#0a0c12;
+  --ink-soft:#23262e;
+  --ink-mute:#65697a;
+  --line:rgba(10,12,18,.10);
+  --line-strong:rgba(10,12,18,.22);
+  --shadow-sm:0 6px 18px rgba(10,12,18,.08);
+  --shadow-md:0 22px 50px -12px rgba(10,12,18,.22);
+  --shadow-lg:0 40px 90px -22px rgba(10,12,18,.34);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}
+a{color:inherit;text-decoration:none;transition:color .2s}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+.container-narrow{max-width:920px;margin:0 auto;padding:0 32px}
+.mono{font-family:'JetBrains Mono',monospace}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-deep)}
+.divider-line{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.5}
+.star{display:inline-block;color:var(--champagne);font-size:.85em;margin:0 6px;vertical-align:middle}
+
+/* Announce */
+.announce{background:var(--slate-deep);color:var(--cream);text-align:center;padding:9px 16px;font-size:11.5px;font-family:'JetBrains Mono',monospace;letter-spacing:.22em;text-transform:uppercase}
+.announce strong{color:var(--champagne-soft);font-weight:500}
+.announce .sep{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--champagne);vertical-align:middle;margin:0 12px}
+.announce .lang{font-size:9.5px;color:var(--mauve-soft)}
+
+.topbar{position:sticky;top:0;left:0;right:0;z-index:100;background:rgba(250,245,235,.88);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:var(--slate-deep);display:grid;place-items:center;color:var(--cream);font-family:'Fraunces';font-weight:500;font-size:20px;letter-spacing:.04em;border:1px solid var(--slate);position:relative}
+.logo-mark::after{content:"";position:absolute;inset:3px;border-radius:50%;border:1px solid rgba(198,168,119,.35)}
+.logo-text{font-family:'Fraunces';font-weight:500;font-size:22px;letter-spacing:.04em;color:var(--ink);line-height:1}
+.logo-text small{display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:var(--ink-mute);font-weight:500;margin-top:6px;text-transform:uppercase}
+nav.main{display:flex;gap:32px;align-items:center}
+nav.main a{font-size:13.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+nav.main a:hover{color:var(--champagne-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:0;font-weight:600;font-size:12px;letter-spacing:.18em;transition:.2s;cursor:pointer;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.btn-primary{background:var(--slate-deep);color:var(--cream);border:1px solid var(--slate-deep)}
+.btn-primary:hover{background:transparent;color:var(--ink)}
+.btn-champagne{background:var(--champagne);color:#fff;border:1px solid var(--champagne)}
+.btn-champagne:hover{background:var(--slate-deep);border-color:var(--slate-deep)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:var(--slate-deep);color:var(--cream);border-color:var(--slate-deep)}
+.btn-ig{background:#000;color:#fff;border:1px solid #000}
+.btn-ig:hover{background:transparent;color:var(--ink)}
+
+/* Hero */
+.hero{padding:90px 0 100px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-200px;right:-180px;width:680px;height:680px;background:radial-gradient(circle,rgba(160,128,153,.28) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-160px;left:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(198,168,119,.18) 0%,transparent 65%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.hero h1{font-family:'Fraunces';font-weight:400;font-size:clamp(48px,6.4vw,92px);line-height:.97;letter-spacing:-.025em;color:var(--ink);margin:24px 0 28px}
+.hero h1 em{font-style:italic;color:var(--champagne-deep);font-weight:500}
+.hero .sub{font-size:18.5px;color:var(--ink-soft);max-width:520px;line-height:1.75;margin-bottom:38px}
+.hero-langs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.hero-langs span{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);font-weight:600;padding:7px 14px;border:1px solid var(--line-strong);background:transparent}
+.hero-langs span b{color:var(--champagne-deep);font-weight:600;margin-right:4px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;border-top:1px solid var(--line)}
+.meta-num{font-family:'Fraunces';font-style:italic;font-size:40px;font-weight:500;color:var(--champagne-deep);letter-spacing:-.02em;line-height:1}
+.meta-num sup{font-size:18px;color:var(--champagne);margin-left:2px;font-weight:500}
+.meta-lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px;font-weight:500;line-height:1.5}
+
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:0;overflow:hidden;background:linear-gradient(160deg,var(--slate) 0%,var(--slate-deep) 60%,var(--ink) 100%);box-shadow:var(--shadow-lg);border:1px solid var(--slate)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 25%,rgba(160,128,153,.28) 0%,transparent 55%),radial-gradient(circle at 22% 80%,rgba(198,168,119,.20) 0%,transparent 60%),radial-gradient(2px 2px at 25% 30%,rgba(255,255,255,.4) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 65% 55%,rgba(255,255,255,.3) 0%,transparent 100%)}
+.hero-visual-content{position:absolute;inset:0;padding:50px 42px;display:flex;flex-direction:column;justify-content:space-between;color:var(--cream)}
+.hv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.hv-badge{background:rgba(239,233,221,.12);backdrop-filter:blur(10px);padding:10px 18px;border-radius:0;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--cream);border:1px solid rgba(239,233,221,.2)}
+.hv-star{font-family:'Fraunces';font-size:54px;color:var(--champagne-soft);line-height:1;font-weight:400}
+.hv-monogram{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);font-family:'Fraunces';font-size:340px;line-height:.6;color:rgba(198,168,119,.12);letter-spacing:.04em;pointer-events:none;font-weight:400;text-align:center;width:100%}
+.hv-bottom{position:relative;z-index:1}
+.hv-bottom h3{font-family:'Fraunces';font-size:38px;font-weight:400;line-height:1.06;letter-spacing:-.015em;margin-bottom:14px;font-style:italic}
+.hv-bottom h3 em{font-style:normal;color:var(--mauve-soft);font-weight:500}
+.hv-bottom p{font-size:14px;color:rgba(239,233,221,.78);line-height:1.7;max-width:340px}
+.hv-line{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(239,233,221,.16);font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne-soft);font-weight:500}
+.hv-line strong{color:var(--cream);font-weight:500}
+
+/* Manifesto */
+.manifesto{padding:140px 0;background:var(--slate-deep);color:var(--cream);position:relative;overflow:hidden;text-align:center}
+.manifesto::before{content:"";position:absolute;top:50%;left:50%;width:1100px;height:1100px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(160,128,153,.18) 0%,transparent 50%);pointer-events:none}
+.manifesto .container-narrow{position:relative;z-index:1}
+.manifesto .eyebrow{color:var(--champagne-soft)}
+.manifesto h2{font-family:'Fraunces';font-weight:400;font-style:italic;font-size:clamp(38px,5vw,66px);line-height:1.16;letter-spacing:-.018em;margin:26px auto 30px;max-width:840px}
+.manifesto h2 em{font-style:normal;color:var(--mauve-soft);font-weight:500}
+.manifesto p.lead{font-size:18px;line-height:1.78;color:rgba(239,233,221,.78);max-width:660px;margin:0 auto}
+.manifesto-sign{display:inline-flex;align-items:center;gap:16px;margin-top:40px;font-family:'Fraunces';font-size:22px;letter-spacing:.06em;color:var(--champagne-soft);line-height:1;font-weight:500;font-style:italic}
+.manifesto-sign::before,.manifesto-sign::after{content:"";width:48px;height:1px;background:var(--champagne);opacity:.5}
+
+/* Section base */
+.section{padding:130px 0}
+.section-head{max-width:820px;margin-bottom:60px}
+.section-head h2{font-family:'Fraunces';font-weight:400;font-size:clamp(38px,4.8vw,62px);line-height:1.04;letter-spacing:-.025em;margin:16px 0 22px;color:var(--ink)}
+.section-head h2 em{font-style:italic;color:var(--champagne-deep);font-weight:500}
+.section-head p{font-size:17.5px;color:var(--ink-soft);max-width:640px;line-height:1.75}
+
+/* Servicios duales */
+.servicios{background:var(--cream-soft)}
+.serv-dual{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.serv-block{background:var(--paper);border:1px solid var(--line);padding:54px 46px;transition:.3s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.serv-block::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--champagne);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.serv-block:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--champagne)}
+.serv-block:hover::before{transform:scaleX(1)}
+.serv-block.dark{background:var(--slate-deep);color:var(--cream);border-color:var(--slate-deep)}
+.serv-block.dark::before{background:var(--mauve)}
+.serv-block.dark:hover{border-color:var(--mauve)}
+.serv-block .tag{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:18px}
+.serv-block.dark .tag{color:var(--mauve-soft)}
+.serv-block h3{font-family:'Fraunces';font-size:42px;font-weight:500;letter-spacing:-.02em;margin-bottom:14px;color:var(--ink);line-height:1.05;font-style:italic}
+.serv-block.dark h3{color:#fff}
+.serv-block .lead{font-size:16px;color:var(--ink-soft);line-height:1.75;margin-bottom:28px}
+.serv-block.dark .lead{color:rgba(239,233,221,.78)}
+.serv-block ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:32px;flex:1}
+.serv-block li{font-size:14.5px;color:var(--ink);padding-left:24px;position:relative;font-weight:400;line-height:1.5}
+.serv-block.dark li{color:rgba(239,233,221,.92)}
+.serv-block li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:1px;background:var(--champagne)}
+.serv-block.dark li::before{background:var(--mauve-soft)}
+.serv-block .price-row{display:flex;justify-content:space-between;align-items:flex-end;padding-top:24px;border-top:1px solid var(--line)}
+.serv-block.dark .price-row{border-top-color:rgba(239,233,221,.18)}
+.serv-block .from{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-weight:500;display:block;margin-bottom:6px}
+.serv-block.dark .from{color:rgba(239,233,221,.6)}
+.serv-block .price{font-family:'Fraunces';font-style:italic;font-size:36px;font-weight:600;color:var(--ink);letter-spacing:-.02em;line-height:1}
+.serv-block.dark .price{color:var(--champagne-soft)}
+.serv-block .price small{font-family:'JetBrains Mono';font-size:11px;color:var(--ink-mute);font-weight:500;letter-spacing:.12em;margin-left:4px;font-style:normal;text-transform:uppercase}
+.serv-block.dark .price small{color:rgba(239,233,221,.5)}
+
+/* Estilos / detalle */
+.estilos{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.est-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.est-card{background:var(--cream-soft);border:1px solid var(--line);padding:38px 32px;transition:.3s;display:flex;flex-direction:column}
+.est-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--champagne)}
+.est-card .num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.est-card .num::after{content:"";flex:1;height:1px;background:var(--line)}
+.est-card h3{font-family:'Fraunces';font-size:28px;font-weight:500;letter-spacing:-.015em;margin-bottom:12px;color:var(--ink);line-height:1.1}
+.est-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.7;margin-bottom:22px;flex:1}
+.est-card ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin-bottom:24px;padding-top:18px;border-top:1px solid var(--line)}
+.est-card li{font-size:13px;color:var(--ink-soft);padding-left:18px;position:relative;font-family:'JetBrains Mono';letter-spacing:.04em}
+.est-card li::before{content:"—";position:absolute;left:0;top:0;color:var(--champagne-deep)}
+
+/* International */
+.intl{background:linear-gradient(165deg,var(--slate) 0%,var(--slate-deep) 100%);color:var(--cream);position:relative;overflow:hidden}
+.intl::before{content:"";position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(160,128,153,.22) 0%,transparent 60%);pointer-events:none}
+.intl::after{content:"";position:absolute;bottom:-150px;left:-120px;width:480px;height:480px;background:radial-gradient(circle,rgba(198,168,119,.18) 0%,transparent 60%);pointer-events:none}
+.intl .container{position:relative;z-index:1}
+.intl-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.intl .eyebrow{color:var(--champagne-soft)}
+.intl h2{font-family:'Fraunces';font-weight:400;font-size:clamp(38px,4.8vw,58px);line-height:1.05;letter-spacing:-.022em;margin:14px 0 26px;color:#fff}
+.intl h2 em{font-style:italic;color:var(--mauve-soft);font-weight:500}
+.intl p.lead{font-size:17.5px;color:rgba(239,233,221,.78);line-height:1.75;margin-bottom:36px;max-width:520px}
+.lang-row{display:flex;flex-direction:column;gap:18px}
+.lang-item{display:grid;grid-template-columns:auto 1fr auto;gap:22px;padding:24px 28px;background:rgba(239,233,221,.04);border:1px solid rgba(239,233,221,.12);align-items:center;transition:.25s}
+.lang-item:hover{border-color:var(--champagne);transform:translateX(4px)}
+.lang-item .flag{font-family:'Fraunces';font-style:italic;font-size:38px;color:var(--champagne-soft);line-height:1;font-weight:500;letter-spacing:-.02em}
+.lang-item .lang-info b{display:block;font-family:'Fraunces';font-size:22px;color:#fff;font-weight:500;letter-spacing:-.005em;margin-bottom:4px}
+.lang-item .lang-info span{font-family:'JetBrains Mono';font-size:11px;color:rgba(239,233,221,.65);letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.lang-item .lang-native{font-family:'Fraunces';font-style:italic;font-size:18px;color:var(--mauve-soft);font-weight:500;text-align:right;letter-spacing:-.005em}
+
+/* Proceso */
+.proceso{background:var(--cream)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px}
+.step{position:relative;padding:38px 28px 32px;background:var(--paper);border:1px solid var(--line);transition:.25s}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--champagne)}
+.step .step-num{font-family:'Fraunces';font-style:italic;font-size:62px;line-height:.7;color:var(--champagne-deep);font-weight:500;letter-spacing:-.04em;margin-bottom:18px}
+.step .label{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-weight:600;margin-bottom:14px;display:block}
+.step h4{font-family:'Fraunces';font-weight:500;font-size:22px;margin-bottom:12px;letter-spacing:-.012em;color:var(--ink)}
+.step p{font-size:13.5px;color:var(--ink-soft);line-height:1.7}
+
+/* FAQ */
+.faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq-item{background:var(--cream-soft);border:1px solid var(--line);padding:30px 32px;transition:.2s}
+.faq-item:hover{border-color:var(--champagne);transform:translateX(3px)}
+.faq-item .q{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:14px}
+.faq-item .q-num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.24em;color:var(--champagne-deep);font-weight:600;text-transform:uppercase;flex-shrink:0}
+.faq-item h4{font-family:'Fraunces';font-size:22px;font-weight:500;color:var(--ink);letter-spacing:-.012em;line-height:1.2}
+.faq-item p{font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+
+/* Contacto */
+.contacto{background:var(--cream-soft)}
+.contacto-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+.v-block{margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.v-block:last-child{border-bottom:none}
+.v-block .lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:10px}
+.v-block .val{font-family:'Fraunces';font-size:24px;font-weight:500;color:var(--ink);letter-spacing:-.008em;line-height:1.3}
+.v-block .val.small{font-size:14.5px;font-family:'Inter';font-weight:400;color:var(--ink-soft);margin-top:6px;line-height:1.6}
+.contacto-card{background:var(--paper);border:1px solid var(--line);padding:44px;box-shadow:var(--shadow-sm)}
+.contacto-card h3{font-family:'Fraunces';font-style:italic;font-size:30px;font-weight:500;color:var(--ink);margin-bottom:14px;letter-spacing:-.015em}
+.contacto-card p{color:var(--ink-soft);font-size:15px;line-height:1.7;margin-bottom:30px}
+.contacto-card .btn{width:100%;justify-content:center;padding:16px;font-size:12px;margin-bottom:10px}
+.contacto-card .side-note{font-size:13px;margin-top:18px;color:var(--ink-mute);line-height:1.6;text-align:center;font-family:'JetBrains Mono';letter-spacing:.06em}
+
+/* Footer */
+footer{background:var(--slate-deep);color:rgba(239,233,221,.7);padding:80px 0 32px}
+.foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:48px;margin-bottom:54px}
+footer h5{color:var(--cream);font-family:'Fraunces';font-size:18px;font-weight:500;margin-bottom:18px;letter-spacing:-.005em;font-style:italic}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+footer a{font-size:14px;color:rgba(239,233,221,.55)}
+footer a:hover{color:var(--champagne-soft)}
+.foot-bot{border-top:1px solid rgba(239,233,221,.12);padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:13px;align-items:center}
+.foot-bot-left{font-family:'Fraunces';font-style:italic;font-size:22px;color:var(--cream);line-height:1;letter-spacing:.04em}
+.foot-bot-right{font-family:'JetBrains Mono';color:rgba(239,233,221,.5);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+
+.ig-float{position:fixed;bottom:24px;right:24px;z-index:90;width:62px;height:62px;border-radius:50%;background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);display:grid;place-items:center;box-shadow:0 14px 32px rgba(220,39,67,.4);animation:pulse-ig 2.4s infinite}
+@keyframes pulse-ig{0%{box-shadow:0 0 0 0 rgba(220,39,67,.55),0 14px 32px rgba(220,39,67,.4)}70%{box-shadow:0 0 0 20px rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}100%{box-shadow:0 0 0 0 rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}}
+.ig-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:1080px){
+  .serv-dual{grid-template-columns:1fr;gap:24px}
+  .est-grid{grid-template-columns:repeat(2,1fr)}
+  .faq-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+}
+@media (max-width:900px){
+  .container,.container-narrow{padding:0 22px}
+  nav.main{display:none}
+  .hero{padding:64px 0 70px}
+  .hero-grid{grid-template-columns:1fr;gap:54px}
+  .hero-meta{grid-template-columns:repeat(2,1fr);gap:18px}
+  .meta-num{font-size:30px}
+  .est-grid{grid-template-columns:1fr;gap:22px}
+  .steps{grid-template-columns:1fr 1fr;gap:18px}
+  .intl-grid,.contacto-grid{grid-template-columns:1fr;gap:50px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:88px 0}
+  .manifesto,.intl{padding:88px 0}
+  .topbar-inner{padding:14px 22px}
+  .lang-item{grid-template-columns:auto 1fr;gap:16px}
+  .lang-item .lang-native{display:none}
+}
+@media (max-width:520px){
+  .steps,.foot-grid{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">
+  <strong>· SIA <span class="star">✦</span> POLANCO ·</strong>
+  <span class="sep"></span>
+  Fine Line Tattoo &amp; Permanent Makeup
+  <span class="sep"></span>
+  <span class="lang">ES · EN · RU</span>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">S</div>
+      <div class="logo-text">SIA <span style="color:var(--champagne)">✦</span><small>POLANCO · CDMX · EST.</small></div>
+    </a>
+    <nav class="main">
+      <a href="#servicios">Servicios</a>
+      <a href="#estilos">Estilos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#intl">International</a>
+    </nav>
+    <a class="btn btn-primary" href="https://instagram.com/sia.tattoos" target="_blank">
+      Book by DM
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Fine Line Tattoo &amp; Permanent Makeup<span class="divider-line"></span>Polanco</span>
+        <h1>Permanent beauty,<br><em>thought to last</em>.</h1>
+        <p class="sub">Estudio boutique en Polanco para clientela internacional. Especializado en fine line tattoo y maquillaje permanente — dos disciplinas, una misma obsesión por la precisión y el detalle.</p>
+        <div class="hero-langs">
+          <span><b>ES</b> Español</span>
+          <span><b>EN</b> English</span>
+          <span><b>RU</b> Русский</span>
+        </div>
+        <div class="hero-ctas">
+          <a class="btn btn-champagne" href="https://instagram.com/sia.tattoos" target="_blank">Book consultation</a>
+          <a class="btn btn-ghost" href="#servicios">View services</a>
+        </div>
+        <div class="hero-meta">
+          <div><div class="meta-num">8.9<sup>K</sup></div><div class="meta-lbl">International community</div></div>
+          <div><div class="meta-num">2</div><div class="meta-lbl">Disciplines · tattoo + pmu</div></div>
+          <div><div class="meta-num">3</div><div class="meta-lbl">Languages spoken</div></div>
+          <div><div class="meta-num">Polanco</div><div class="meta-lbl">Estudio fijo · CDMX</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-monogram">✦</div>
+        <div class="hero-visual-content">
+          <div class="hv-top">
+            <div class="hv-badge">SIA · EST. STUDIO · 2026</div>
+            <div class="hv-star">✦</div>
+          </div>
+          <div class="hv-bottom">
+            <h3>Two crafts, one <em>standard</em>.</h3>
+            <p>Fine line tattoo by hand and permanent makeup by precision tools — both demanding the same things: clean lines, intention and patience.</p>
+            <div class="hv-line">
+              <span>● Polanco Studio</span>
+              <strong>@sia.tattoos</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="container-narrow">
+    <span class="eyebrow">Philosophy · Filosofía</span>
+    <h2>Lo que se queda en tu piel debe llegar con la calma que <em>merece</em>.</h2>
+    <p class="lead">Trabajo dos disciplinas distintas — tatuaje fineline y maquillaje permanente — pero las uno una misma idea: nada se hace con prisa. Cada cita empieza con conversación, sigue con diseño y termina con un trabajo que vas a llevar puesto durante años. Ese tiempo merece pensarse antes de empezar.</p>
+    <div class="manifesto-sign">SIA <span class="star">✦</span></div>
+  </div>
+</section>
+
+<!-- Servicios duales -->
+<section class="section servicios" id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Servicios · Services</span>
+      <h2>Dos disciplinas, <em>un mismo estudio</em>.</h2>
+      <p>Tatuaje fineline y maquillaje permanente bajo una sola dirección. Si vienes por uno y te interesa el otro, podemos combinar la consulta.</p>
+    </div>
+    <div class="serv-dual">
+
+      <div class="serv-block">
+        <span class="tag">i / Fine Line Tattoo</span>
+        <h3>Tatuajes</h3>
+        <p class="lead">Tatuajes delicados de línea fina pensados para envejecer hermoso. Símbolos personales, botánicos minimalistas, letras manuscritas, animales pequeños — todo con el mismo estándar de detalle y limpieza.</p>
+        <ul>
+          <li>Símbolos &amp; letras minimalistas</li>
+          <li>Botánica delicada · animales pequeños</li>
+          <li>Diseños custom con boceto previo</li>
+          <li>Cuidado post-tatuaje guiado</li>
+        </ul>
+        <div class="price-row">
+          <div>
+            <span class="from">Desde · From</span>
+            <div class="price">$1,500<small>MXN</small></div>
+          </div>
+          <a href="https://instagram.com/sia.tattoos" target="_blank" class="btn btn-primary" style="padding:10px 18px;font-size:11px">Book →</a>
+        </div>
+      </div>
+
+      <div class="serv-block dark">
+        <span class="tag">ii / Permanent Makeup</span>
+        <h3>PMU &amp; Micropigmentación</h3>
+        <p class="lead">Cejas hair stroke, labios tinte natural, eyeliner cosmético. Pigmentación profesional con técnica de precisión — para que despertar lista no requiera 20 minutos de espejo cada mañana.</p>
+        <ul>
+          <li>Cejas hair stroke · powder · combo</li>
+          <li>Labios — tinte natural &amp; contorno</li>
+          <li>Eyeliner cosmético clásico</li>
+          <li>Sesión de retoque a 6 semanas incluida</li>
+        </ul>
+        <div class="price-row">
+          <div>
+            <span class="from">Desde · From</span>
+            <div class="price">$4,500<small>MXN</small></div>
+          </div>
+          <a href="https://instagram.com/sia.pmu.artist" target="_blank" class="btn btn-champagne" style="padding:10px 18px;font-size:11px">Book PMU →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Estilos -->
+<section class="section estilos" id="estilos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Signature styles</span>
+      <h2>Tres lenguajes de <em>línea fina</em>.</h2>
+      <p>Cada pieza es única, pero mi trabajo se mueve entre estos tres estilos. Trae tu idea — la adaptamos juntas hasta que sea tuya.</p>
+    </div>
+    <div class="est-grid">
+
+      <div class="est-card">
+        <span class="num">i / Minimal</span>
+        <h3>Símbolos &amp; letras</h3>
+        <p>Lo más íntimo. Símbolos personales, palabras significativas, iniciales que dicen mucho con poco. Ideal si es tu primer tatuaje.</p>
+        <ul>
+          <li>Sesión 30-60 min</li>
+          <li>Trazo único delgado</li>
+          <li>Zonas discretas o visibles</li>
+        </ul>
+      </div>
+
+      <div class="est-card">
+        <span class="num">ii / Botanical</span>
+        <h3>Naturaleza fina</h3>
+        <p>Flores, hojas, ramas y animales pequeños tatuados con la delicadeza de una ilustración botánica. Composiciones que fluyen con el cuerpo.</p>
+        <ul>
+          <li>Flores · hojas · plantas</li>
+          <li>Mariposas · pájaros · animales</li>
+          <li>Sesión 1-2 horas</li>
+        </ul>
+      </div>
+
+      <div class="est-card">
+        <span class="num">iii / Custom</span>
+        <h3>Bespoke design</h3>
+        <p>El proceso más íntimo. Conversación, boceto, ajustes — hasta que la pieza sea exactamente lo que imaginas. Mi favorito.</p>
+        <ul>
+          <li>Boceto inicial incluido</li>
+          <li>Hasta 2 rondas de ajustes</li>
+          <li>Pensado para tu cuerpo</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- International -->
+<section class="section intl" id="intl">
+  <div class="container">
+    <div class="intl-grid">
+      <div>
+        <span class="eyebrow">International clientele</span>
+        <h2>Tres idiomas. Una <em>misma calidad</em>.</h2>
+        <p class="lead">Atiendo en español, inglés y ruso — para que residentes y visitantes internacionales en Polanco puedan agendar y comunicarse en su idioma sin perderse en traducciones. Si estás de paso por CDMX y quieres un tatuaje hecho bien, somos la opción correcta.</p>
+        <a class="btn btn-champagne" href="https://instagram.com/sia.tattoos" target="_blank">Book in your language</a>
+      </div>
+      <div class="lang-row">
+        <div class="lang-item">
+          <div class="flag">ES</div>
+          <div class="lang-info"><b>Español</b><span>Native · CDMX based</span></div>
+          <div class="lang-native">¡Bienvenida!</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">EN</div>
+          <div class="lang-info"><b>English</b><span>Fluent · for international clients</span></div>
+          <div class="lang-native">Welcome.</div>
+        </div>
+        <div class="lang-item">
+          <div class="flag">RU</div>
+          <div class="lang-info"><b>Русский</b><span>Fluent · для русскоязычных клиентов</span></div>
+          <div class="lang-native">Добро пожаловать</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Proceso -->
+<section class="section proceso" id="proceso">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Booking process</span>
+      <h2>Del DM a tu primera <em>cita</em>.</h2>
+      <p>Cuatro pasos pensados para que tu primera consulta sea tan profesional como el trabajo en sí. Mismo proceso para tattoo y PMU.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="label">Step 01</span>
+        <div class="step-num">i</div>
+        <h4>DM</h4>
+        <p>Mándame tu idea, fotos de referencia y la zona (o el servicio PMU que buscas). Respondo en menos de 48 horas.</p>
+      </div>
+      <div class="step">
+        <span class="label">Step 02</span>
+        <div class="step-num">ii</div>
+        <h4>Consulta</h4>
+        <p>Conversación virtual o presencial. Para PMU, mapping de cejas/labios sin compromiso. Para tattoo, boceto digital inicial.</p>
+      </div>
+      <div class="step">
+        <span class="label">Step 03</span>
+        <div class="step-num">iii</div>
+        <h4>Booking &amp; deposit</h4>
+        <p>Confirmamos fecha con depósito. Se descuenta del total el día de la sesión. Te confirmo dirección exacta del estudio.</p>
+      </div>
+      <div class="step">
+        <span class="label">Step 04</span>
+        <div class="step-num">iv</div>
+        <h4>Session &amp; aftercare</h4>
+        <p>Sesión sin prisas en estudio Polanco. Te entrego guía detallada de cuidados y quedo disponible hasta sanación completa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Frequently asked · FAQ</span>
+      <h2>Lo que más me <em>preguntan</em>.</h2>
+      <p>Dudas más comunes que llegan por DM, respondidas directo. Si tu pregunta no está, escríbeme.</p>
+    </div>
+    <div class="faq-grid">
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">01</span><h4>¿Tattoo y PMU son lo mismo?</h4></div>
+        <p>No. Tattoo es ilustrativo y profundo en la piel. PMU es cosmético, más superficial, pensado para durar 1-3 años y reabsorberse. Cada uno tiene técnica, máquina y proceso diferentes.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">02</span><h4>How much for a tattoo?</h4></div>
+        <p>Tatuajes desde $1,500 MXN (minimal) hasta $5,000+ (custom grande). PMU desde $4,500 MXN (cejas hair stroke). Cotización exacta por DM con tu idea.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">03</span><h4>¿Cuánto dura el PMU?</h4></div>
+        <p>Cejas hair stroke: 1-2 años. Labios tinte: 2-3 años. Eyeliner: 2-4 años. Depende del tipo de piel, exposición al sol y cuidados. Se recomienda retoque anual para mantener.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">04</span><h4>Do you speak English?</h4></div>
+        <p>Yes, fluently. I also speak Russian. The entire booking process, consultation and session can be conducted in English, Spanish or Russian — whatever feels most comfortable for you.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">05</span><h4>¿Cómo es el anticipo?</h4></div>
+        <p>$500-$1,000 MXN según servicio. Se descuenta del total el día de la cita. Cambios con 48h+ de anticipación trasladan el depósito sin costo.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">06</span><h4>¿Visitas otras ciudades?</h4></div>
+        <p>Mi estudio fijo es Polanco, CDMX. Ocasionalmente hago tour a otras ciudades — se anuncia en Instagram con 1-2 meses de anticipación.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="section contacto">
+  <div class="container">
+    <div class="contacto-grid">
+      <div>
+        <span class="eyebrow">Contact · Contacto</span>
+        <h2 style="font-family:'Fraunces';font-size:clamp(36px,4.4vw,56px);font-weight:400;line-height:1.04;letter-spacing:-.022em;margin:14px 0 32px;color:var(--ink)">Let's talk about your <em style="font-style:italic;color:var(--champagne-deep);font-weight:500">piece</em>.</h2>
+
+        <div class="v-block">
+          <div class="lbl">Instagram · Tattoo</div>
+          <div class="val">@sia.tattoos</div>
+          <div class="val small">Booking principal · 8.9K community · 372 posts</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Instagram · PMU</div>
+          <div class="val">@sia.pmu.artist</div>
+          <div class="val small">Cuenta dedicada de permanent makeup</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Estudio</div>
+          <div class="val">Polanco, CDMX</div>
+          <div class="val small">Dirección exacta se confirma al agendar cita</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Idiomas</div>
+          <div class="val">Español · English · Русский</div>
+        </div>
+      </div>
+
+      <div class="contacto-card">
+        <h3>Book a consultation</h3>
+        <p>Mándame: tu idea o servicio, fotos de referencia, zona del cuerpo (para tattoo) y rango de fechas. Respondo con boceto/mapping y cotización en menos de 48 horas.</p>
+        <a class="btn btn-ig" href="https://instagram.com/sia.tattoos" target="_blank">DM @sia.tattoos · Tattoo</a>
+        <a class="btn btn-champagne" href="https://instagram.com/sia.pmu.artist" target="_blank">DM @sia.pmu.artist · PMU</a>
+        <div class="side-note">Response &lt; 48h · ES · EN · RU</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+          <div style="width:46px;height:46px;border-radius:50%;background:var(--champagne);display:grid;place-items:center;color:var(--ink);font-family:'Fraunces';font-size:20px;font-weight:500;letter-spacing:.04em">S</div>
+          <div style="font-family:'Fraunces';font-weight:500;font-size:22px;color:var(--cream);line-height:1;letter-spacing:.04em">SIA <span style="color:var(--champagne)">✦</span><small style="display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.28em;color:rgba(239,233,221,.45);font-weight:500;margin-top:6px;text-transform:uppercase">POLANCO · CDMX</small></div>
+        </div>
+        <p style="font-size:14px;line-height:1.7;max-width:340px;color:rgba(239,233,221,.55);margin-top:14px">Fine line tattoo &amp; permanent makeup studio. Polanco, Ciudad de México. Atención trilingüe — ES · EN · RU.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#servicios">Fine Line Tattoo</a></li>
+          <li><a href="#servicios">Permanent Makeup</a></li>
+          <li><a href="#estilos">Signature styles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#proceso">Booking process</a></li>
+          <li><a href="#intl">International</a></li>
+          <li><a href="#proceso">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="https://instagram.com/sia.tattoos" target="_blank">@sia.tattoos</a></li>
+          <li><a href="https://instagram.com/sia.pmu.artist" target="_blank">@sia.pmu.artist</a></li>
+          <li><a href="https://www.threads.com/@sia.tattoos" target="_blank">Threads</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div class="foot-bot-left">SIA <span style="color:var(--champagne)">✦</span> © 2026</div>
+      <div class="foot-bot-right">Polanco · Mexico City · Trilingual</div>
+    </div>
+  </div>
+</footer>
+
+<a class="ig-float" href="https://instagram.com/sia.tattoos" target="_blank" aria-label="Instagram">
+  <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s0-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.71-2.13 1.38-.67.67-1.08 1.34-1.38 2.13-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.71 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.71-1.46-1.38-2.13-.67-.67-1.34-1.08-2.13-1.38-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zm0 10.16a4 4 0 110-8 4 4 0 010 8zm6.41-10.4a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg>
+</a>
+
+</body>
+</html>
